@@ -1,11 +1,9 @@
 Claim : **On MNIST, with a two-layer ReLU network and dropout, Adam reaches a lower training cost than AdaGrad, RMSProp, SGD with momentum and AdaDelta.**
 
 
-References : **Adam: A method for stochastic Optimization** by Diederik P. Kingma and Jimmy Lei Ba
+References : **Adam: A method for stochastic Optimization** by Diederik P. Kingma and Jimmy Lei Ba https://arxiv.org/pdf/1412.6980
 
-Code Implementations : 1.  https://github.com/thetechdude124/Adam-Optimization-From-Scratch
-
-                       2. https://machinelearningmastery.com/adam-optimization-from-scratch/
+Code Implementations : 1.  https://github.com/thetechdude124/Adam-Optimization-From-Scratch  , 2. https://machinelearningmastery.com/adam-optimization-from-scratch/
 
 
 
@@ -107,7 +105,7 @@ Paper's Output:
 
 
 
-**Conclusion: **
+**Conclusion:**
 
 Adam has a better training cost than RMSProp and and AdaDelta, but SGDNesterov and AdaGrad have better training cost than Adam(for epoch = 10), the paper used 200 epochs which can affect the result
 
