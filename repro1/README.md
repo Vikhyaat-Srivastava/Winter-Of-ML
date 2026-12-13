@@ -4,6 +4,7 @@ Claim : **On MNIST, with a two-layer ReLU network and dropout, Adam reaches a lo
 References : **Adam: A method for stochastic Optimization** by Diederik P. Kingma and Jimmy Lei Ba
 
 Code Implementations : 1.  https://github.com/thetechdude124/Adam-Optimization-From-Scratch
+
                        2. https://machinelearningmastery.com/adam-optimization-from-scratch/
 
 
